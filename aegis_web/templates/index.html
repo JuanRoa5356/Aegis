@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AEGiS</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <header>
+        <h1>AEGiS</h1>
+        <nav>
+            <a href="/login">Iniciar sesión</a>
+            <a href="/register">Registrarse</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="center">
+            <img src="https://cdn-icons-png.flaticon.com/512/5556/5556468.png" alt="Logo" class="logo">
+            <h2>AEGiS</h2>
+        </div>
+
+        <div class="item top-left">Personalización avanzada: Planes adaptados por objetivos (fuerza/hipertrofia/pérdida de grasa) con tests iniciales y ajustes automáticos cada 4 semanas.</div>
+        <div class="item bottom-left">Mejora en captura de feedback: Formularios simples y métricas (fatiga, dolor, progreso) para ajustar el plan y priorizar la seguridad.</div>
+        <div class="item top-right">Rutinas individualizadas: Generador de rutinas basado en nivel, disponibilidad de equipo y tiempos, con 5 ejercicios por sesión y variación semanal.</div>
+        <div class="item bottom-right">Seguridad y privacidad reforzada: Autenticación básica segura (hash de contraseñas), roles (usuario/entrenador) y almacenamiento cifrado de datos sensibles.</div>
+    </main>
+</body>
+</html>
